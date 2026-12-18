@@ -1,0 +1,3 @@
+#!/usr/bin/env sh
+# Codemagic images provide Gradle. This wrapper delegates to the installed Gradle.
+exec gradle "$@"
